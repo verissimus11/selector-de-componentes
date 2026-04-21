@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python3 -c \"from series import format_value; print\\('OK'\\)\")",
+      "Bash(py -3 -c \"from series import format_value; print\\('OK'\\)\")",
+      "Bash(py -3 -c ' *)",
+      "Bash(python -c \"import tkinter; print\\('tkinter OK'\\)\")"
+    ]
+  }
+}
